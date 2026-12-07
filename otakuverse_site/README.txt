@@ -18,7 +18,8 @@ FUNCIONES
 - Fichas con sinopsis, puntuación, estado, episodios/capítulos y volúmenes cuando la fuente lo informa.
 - Listados de popularidad, estrenos y episodios registrados.
 - Catálogos de anime, manga, manhwa y novelas ligeras con paginación para seguir explorando resultados.
-- Búsqueda de novelas/libros y ediciones mediante Google Books API.
+- Catálogo paginado de novelas ligeras mediante Open Library.
+- Búsqueda de ediciones, ISBN, editoriales y enlaces de compra mediante Google Books API.
 - Enlaces a servicios oficiales para ver anime, leer manga/manhwa y comprar novelas o ediciones impresas.
 - Favoritos guardados localmente en el navegador.
 - Diseño adaptable a PC, tablet y teléfono.
@@ -30,6 +31,7 @@ La clasificación de manhwa y novelas ligeras depende de los metadatos que entre
 
 FUENTES Y ATRIBUCIÓN
 - Kitsu API: https://hummingbird-me.github.io/api-docs/
+- Open Library Search API: https://openlibrary.org/dev/docs/api/search
 - Google Books API: https://developers.google.com/books/docs/v1/using
 - MANGA Plus: https://mangaplus.shueisha.co.jp/
 - VIZ: https://www.viz.com/shonenjump
